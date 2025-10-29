@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "793330632732",
+    "project_id": "workoutapp-30d98",
+    "storage_bucket": "workoutapp-30d98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793330632732:android:ce7a40a18430fc1262b7d9",
+        "android_client_info": {
+          "package_name": "com.example.app_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA80sfStqlXJriygKTDVs1leRlzI1ssqPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793330632732:android:8438bd9b5debbf1162b7d9",
+        "android_client_info": {
+          "package_name": "com.example.miuni_aprendizaje"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA80sfStqlXJriygKTDVs1leRlzI1ssqPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
