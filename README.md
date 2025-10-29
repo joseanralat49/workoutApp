@@ -1,6 +1,6 @@
-# app_3
+# Workout_Logger
 
-A new Flutter project.
+A workout logger where you can add/edit/delee workouts with excercises, sets per excercise and reps per sets. Uses firebase Authentication and firebase database.
 
 ## Getting Started
 
@@ -14,3 +14,4 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
