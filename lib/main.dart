@@ -9,6 +9,7 @@ import 'package:app_3/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:sizer/sizer.dart';
 import 'features/themes/light_theme.dart';
 
 void main() async {
@@ -36,11 +37,14 @@ class MyApp extends StatelessWidget {
               final authCubit = context.read<AuthCubit>();
               final router = AppRouter.create(authCubit);
 
-              return MaterialApp.router(
-                debugShowCheckedModeBanner: false,
-                theme: lightMode,
-                darkTheme: darkMode,
-                routerConfig: router,
+              return Sizer(
+                builder: (context,orientation, devicetype){
+                return MaterialApp.router(
+                  debugShowCheckedModeBanner: false,
+                  theme: lightMode,
+                  darkTheme: darkMode,
+                  routerConfig: router,
+                );}
               );
             }));
   }

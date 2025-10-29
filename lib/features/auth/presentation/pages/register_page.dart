@@ -3,6 +3,7 @@ import 'package:app_3/features/auth/presentation/widgets/mi_textfield.dart';
 import 'package:app_3/features/auth/presentation/widgets/my_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:sizer/sizer.dart';
 import '../cubits/auth_cubit.dart';
 
 class RegisterPage extends StatefulWidget {
@@ -57,29 +58,32 @@ class _RegisterPage extends State<RegisterPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          const Icon(Icons.fitness_center, size: 100),
-          const SizedBox(height: 20),
-          const Text("Let's get started!", style: TextStyle(fontSize: 25)),
-          const SizedBox(height: 50),
-          MyTextField(controller: nameController, hintText: 'Name', obscureText: false),
-          MyTextField(controller: emailController, hintText: 'Email', obscureText: false),
-          MyTextField(controller: passwordController, hintText: 'Password', obscureText: true),
-          MyTextField(controller: confirmPasswordController, hintText: 'Confirm Password', obscureText: true),
-          MyButton(onTap: register, text: 'Sign Up'),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.end,
-            children: [
-              const Text('Already have an Account? '),
-              GestureDetector(
-                onTap: widget.togglePages,
-                child: const Text('Log In  ', style: TextStyle(fontWeight: FontWeight.bold)),
-              ),
-            ],
-          ),
-        ],
+      body: Padding(
+        padding:  EdgeInsets.symmetric(horizontal: 4.w),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Icon(Icons.fitness_center, size: 100),
+            const SizedBox(height: 20),
+            const Text("Let's get started!", style: TextStyle(fontSize: 25)),
+            const SizedBox(height: 50),
+            MyTextField(controller: nameController, hintText: 'Name', obscureText: false),
+            MyTextField(controller: emailController, hintText: 'Email', obscureText: false),
+            MyTextField(controller: passwordController, hintText: 'Password', obscureText: true),
+            MyTextField(controller: confirmPasswordController, hintText: 'Confirm Password', obscureText: true),
+            MyButton(onTap: register, text: 'Sign Up'),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                const Text('Already have an Account? '),
+                GestureDetector(
+                  onTap: widget.togglePages,
+                  child: const Text('Log In  ', style: TextStyle(fontWeight: FontWeight.bold)),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

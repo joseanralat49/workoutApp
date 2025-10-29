@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:sizer/sizer.dart';
 import 'package:uuid/uuid.dart';
 import '../../../auth/presentation/cubits/auth_cubit.dart';
 import '../../domain/model/excercises.dart';
@@ -163,7 +164,7 @@ class _EditWorkoutPageState extends State<EditWorkoutPage> {
         ],
       ),
       body: Padding(
-        padding: const EdgeInsets.all(10),
+        padding:  EdgeInsets.symmetric(horizontal: 4.w,vertical: 2.h),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
